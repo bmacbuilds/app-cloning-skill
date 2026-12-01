@@ -39,7 +39,7 @@ Reads everything in `appcloning-plan/`. Writes `appcloning-plan/deploy.md` (the 
 Run every check and paste the results into `deploy.md`:
 
 ```bash
-npx playwright test                                                  # test
+npx --no-install playwright test                                     # test
 python3 ../diff/parity.py appcloning-plan/features.csv               # must-haves done
 python3 ../brand/sweep.py . --config appcloning-plan/brand.json      # exit 0: clean
 python3 ../launch/listing.py appcloning-plan/launch/listing.json     # if shipping to stores

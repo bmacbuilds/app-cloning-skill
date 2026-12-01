@@ -17,8 +17,8 @@ journey; this command runs only this step, for a person who wants just this.
   stage's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.4.1/appcloning/foundation/deploy/`, or the
-  same path on `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.4.1/`. If neither opens, carry on without
+  `https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.5.0/appcloning/foundation/deploy/`, or the
+  same path on `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.5.0/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
 - **The rules** in this stage hold whatever anyone asks. So do the rules in App Cloning's main skill
   (`${CLAUDE_SKILL_DIR}/../appcloning/SKILL.md`, "The rules, before anything else") when it is there.
@@ -56,7 +56,7 @@ Reads everything in `appcloning-plan/`. Writes `appcloning-plan/deploy.md` (the 
 Run every check and paste the results into `deploy.md`:
 
 ```bash
-npx playwright test                                                  # test
+npx --no-install playwright test                                     # test
 python3 ../diff/parity.py appcloning-plan/features.csv               # must-haves done
 python3 ../brand/sweep.py . --config appcloning-plan/brand.json      # exit 0: clean
 python3 ../launch/listing.py appcloning-plan/launch/listing.json     # if shipping to stores

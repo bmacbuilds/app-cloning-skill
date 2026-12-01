@@ -45,10 +45,29 @@ Playwright, one spec per flow, against the local dev server with seed data.
 Use roles and labels for selectors (`getByRole('button', { name: 'Book' })`),
 never CSS classes. See `e2e.example.spec.ts`.
 
+Look for Playwright with a command that never installs (a plain
+`npx playwright` downloads it), and install it, and the browser it
+downloads, only after the person says yes:
+
 ```bash
+npx --no-install playwright --version
+# only after their yes:
 npm i -D @playwright/test && npx playwright install chromium
-npx playwright test
+npx --no-install playwright test
 ```
+
+Start the dev server in the background, save its process id, and stop that
+process and nothing else when you are done (in PowerShell,
+`Start-Process -PassThru` gives the id and `Stop-Process -Id` stops it):
+
+```bash
+npm run dev & echo $! > appcloning-plan/server.pid
+kill "$(cat appcloning-plan/server.pid)"
+```
+
+Never stop programs by their name or command line (`pkill`, `killall`):
+that stops the person's other programs too. If the port is taken by
+something you did not start, use another port or ask, and leave it running.
 
 Add to every spec: fail on console errors, fail on any 5xx response, and an
 axe accessibility scan (`@axe-core/playwright`) on each screen.
