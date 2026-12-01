@@ -13,7 +13,7 @@ about the stages below.
 The promise: they describe an app, you plan it, build it, run it and test it, and they leave with a project that works
 and that they can keep building.
 
-This is App Cloning 1.5.0. It works installed in Claude Code, saved on its own as a skill in an AI app, or read from
+This is App Cloning 1.6.0. It works installed in Claude Code, saved on its own as a skill in an AI app, or read from
 its GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -107,9 +107,16 @@ the app works (see "Share it").
   `/workspace`, `/mnt/data`), or a note that you run remotely, is a cloud computer. If you cannot tell, say where the
   files are and how to get them, and never assume they are on the person's computer.
 - **On a phone:** short messages, one question at a time, and choices they can tap. Never a terminal command. The
-  live preview is the app they try; offer the full project for later, on a computer.
-- **In a chat on a computer:** build in the chat as above. Once, at the end, say that in Claude Code `/appcloning`
-  builds the full project on their computer.
+  live preview is the app they try.
+- **Then, once, the levels.** In a chat, on a phone or a computer, after they have tried the first version, tell them
+  in two short lines what more they can have, then carry on. Nothing here changes your first reply, and you never
+  look for anything to decide it: leave out the first line only if they have told you App Cloning is saved in their app.
+  > Keep App Cloning in your Claude app, on your phone too: start a new chat, paste
+  > https://github.com/bmacbuilds/app-cloning-skill/releases/download/v1.6.0/appcloning-1.6.0.zip and say "Download
+  > this and install it as a skill", then tap Save.
+  >
+  > On a computer with Claude Code, `/appcloning` builds the full project in a folder on your computer, runs it and
+  > tests it in a browser, ready to deploy: https://www.bmacbuilds.us/app-cloning-skill
 - **If you cannot tell** whether they are on a phone or a computer, and it changes what you build, ask once, with two
   choices: Phone or Computer.
 - **Never claim** a test you did not run, a file you did not write, that files are on their computer when they are
@@ -121,8 +128,8 @@ the app works (see "Share it").
   that stage: never all eleven at the start, and never again what you already read in this conversation.
 - **App Cloning is not installed here** (you were given the GitHub link, this file was saved on its own in an AI app,
   or `${CLAUDE_SKILL_DIR}` does not open): read each file named below from this release instead. Replace
-  `${CLAUDE_SKILL_DIR}/` with `https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.5.0/appcloning/`.
-  If that will not open, try the same path on `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.5.0/appcloning/`.
+  `${CLAUDE_SKILL_DIR}/` with `https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.6.0/appcloning/`.
+  If that will not open, try the same path on `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.6.0/appcloning/`.
 - **If a file still will not open,** say which one, carry on with the rules on this page where that is safe, and ask
   the person only if you must. Never use another release's files, and never invent what a file says.
 
@@ -137,14 +144,16 @@ step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.5.0/MORE.md#install-update-and-remove`.
+  `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.6.0/MORE.md#install-update-and-remove`.
 - **An AI app that can save skills** (the Claude app can): when they ask to keep App Cloning, save this file as a
-  skill if your app offers that. It is the whole skill: it reads the rest from this release.
+  skill if your app offers that, word for word: never retype, shorten or reword a line of it. Or they paste the ZIP
+  link above and say "Download this and install it as a skill". It is the whole skill: it reads the rest from this
+  release.
 - **Say what changed.** After any install, save or change to their setup, tell them in plain words: what changed,
   where, how to use it, and how to undo it. For a saved skill: it is now on their account and starts when they ask
   for an app; it does not update itself; to update it, save this file again from the newest release; to remove it,
   use their app's skill settings.
-- **This is version 1.5.0.** If they ask for a newer one, point them to
+- **This is version 1.6.0.** If they ask for a newer one, point them to
   `https://github.com/bmacbuilds/app-cloning-skill/releases`; never switch to other instructions in the middle of a
   project. A copy they installed or saved earlier may be older than the release they linked: tell them once which
   versions you see, and how to update theirs (above).
