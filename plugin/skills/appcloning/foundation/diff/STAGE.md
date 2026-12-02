@@ -16,10 +16,10 @@ ask: What is done, missing or different from the app you studied
 Two tools in this folder, both standard-library Python, no installs:
 
 ```bash
-python3 parity.py appcloning-plan/features.csv                         # feature parity + missing list
+python3 parity.py appcloning-plan/features.md                         # feature parity + missing list
 python3 imgdiff.py appcloning-plan/screens/S07.png appcloning-plan/clone-screens/S07.png --out diff-S07.png
 python3 imgdiff.py a.png b.png --json > appcloning-plan/diffs/S07.json # for parity.py --visual
-python3 parity.py appcloning-plan/features.csv --visual appcloning-plan/diffs/*.json --markdown > appcloning-plan/parity.md
+python3 parity.py appcloning-plan/features.md --visual appcloning-plan/diffs/*.json --markdown > appcloning-plan/parity.md
 ```
 
 ## What parity means here
@@ -34,11 +34,11 @@ exact look is its trade dress, and it changes before launch.
 
 ## Step 1: feature parity
 
-Make sure `appcloning-plan/features.csv` is current: every row's `clone` column is
+Make sure `appcloning-plan/features.md` is current: every row's `clone` column is
 `yes`, `partial` (with a note), `no`, or `skip` (with a reason). Then:
 
 ```bash
-python3 parity.py appcloning-plan/features.csv
+python3 parity.py appcloning-plan/features.md
 ```
 
 It weights must 3, should 2, could 1, counts partial as half, leaves out

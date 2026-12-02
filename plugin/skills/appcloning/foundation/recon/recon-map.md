@@ -47,7 +47,7 @@ Relationships: {{User 1-n EventType, EventType 1-n Booking, ...}}
 
 ## Feature matrix
 
-See `features.csv`. Must: {{n}}, should: {{n}}, could: {{n}}, skip: {{n}}.
+See `features.md`. Must: {{n}}, should: {{n}}, could: {{n}}, skip: {{n}}.
 
 ## Out of scope (cannot or should not be cloned)
 

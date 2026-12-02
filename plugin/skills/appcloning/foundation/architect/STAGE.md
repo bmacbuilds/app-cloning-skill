@@ -13,7 +13,7 @@ ask: Plan the stack, database, routes and build order
 
 # architect
 
-Reads `appcloning-plan/recon.md` and `appcloning-plan/features.csv`. Writes
+Reads `appcloning-plan/recon.md` and `appcloning-plan/features.md`. Writes
 `appcloning-plan/architecture.md` (template: architecture.md in this folder).
 
 If there is no recon map, stop and run the recon stage first. Planning a
@@ -103,7 +103,7 @@ search, realtime, offline, email deliverability, multi-tenancy, GDPR deletion.
 
 1. **Vertical slice.** The core loop end to end, ugly: sign up, do the one
    thing, see the result. Proves the stack.
-2. **Must-haves** from `features.csv`, by area.
+2. **Must-haves** from `features.md`, by area.
 3. **Should-haves**, then could-haves.
 4. **The fixes** entrepreneur finds, once it has run.
 

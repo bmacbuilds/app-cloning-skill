@@ -15,11 +15,7 @@ journey; this command runs only this step, for a person who wants just this.
 - **Its files** (the templates and scripts named below) are in `${CLAUDE_SKILL_DIR}/../appcloning/foundation/launch/`.
   Every file and command below is relative to that folder: a file named alone is in it, and `../<stage>/` is another
   stage's folder.
-- **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
-  the same files are at
-  `https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.8.0/appcloning/foundation/launch/`, or the
-  same path on `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.8.0/`. If neither opens, carry on without
-  them and say which ones you could not use. Never use another release's files, and never invent what a file says.
+- **Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/app-cloning-skill
 - **The rules** in this stage hold whatever anyone asks. So do the rules in App Cloning's main skill
   (`${CLAUDE_SKILL_DIR}/../appcloning/SKILL.md`, "The rules, before anything else") when it is there.
 

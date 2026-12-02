@@ -40,7 +40,7 @@ Run every check and paste the results into `deploy.md`:
 
 ```bash
 npx --no-install playwright test                                     # test
-python3 ../diff/parity.py appcloning-plan/features.csv               # must-haves done
+python3 ../diff/parity.py appcloning-plan/features.md               # must-haves done
 python3 ../brand/sweep.py . --config appcloning-plan/brand.json      # exit 0: clean
 python3 ../launch/listing.py appcloning-plan/launch/listing.json     # if shipping to stores
 npm run build                                                        # production build passes

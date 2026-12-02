@@ -15,11 +15,7 @@ journey; this command runs only this step, for a person who wants just this.
 - **Its files** (the templates and scripts named below) are in `${CLAUDE_SKILL_DIR}/../appcloning/foundation/build/`.
   Every file and command below is relative to that folder: a file named alone is in it, and `../<stage>/` is another
   stage's folder.
-- **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
-  the same files are at
-  `https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.8.0/appcloning/foundation/build/`, or the
-  same path on `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.8.0/`. If neither opens, carry on without
-  them and say which ones you could not use. Never use another release's files, and never invent what a file says.
+- **Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/app-cloning-skill
 - **The rules** in this stage hold whatever anyone asks. So do the rules in App Cloning's main skill
   (`${CLAUDE_SKILL_DIR}/../appcloning/SKILL.md`, "The rules, before anything else") when it is there.
 
@@ -31,7 +27,7 @@ starting, look for earlier App Cloning work in their folder (`appcloning-plan/`)
 # build
 
 Reads `appcloning-plan/recon.md`, `appcloning-plan/architecture.md`, `appcloning-plan/design/`.
-Updates `appcloning-plan/features.csv` (the `clone` column) and keeps
+Updates `appcloning-plan/features.md` (the `clone` column) and keeps
 `appcloning-plan/build-log.md`.
 
 ## The rules
@@ -72,7 +68,7 @@ Work in the order of `architecture.md`. For each screen:
    mobile width.
 5. Basics, every time: semantic HTML, labels on inputs, keyboard reachable,
    visible focus, images with alt text.
-6. Set the matching rows in `features.csv` to `yes` or `partial` (with a note).
+6. Set the matching rows in `features.md` to `yes` or `partial` (with a note).
 7. Screenshot it at the same viewport as the reference into
    `appcloning-plan/clone-screens/S07.png` for diff.
 8. One commit per screen: `build: S07 booking page`.
@@ -84,7 +80,7 @@ Work in the order of `architecture.md`. For each screen:
 - [ ] keyboard only: can complete the flow
 - [ ] no console errors
 - [ ] no hard-coded copy borrowed from the original
-- [ ] features.csv updated
+- [ ] features.md updated
 - [ ] screenshot saved for diff
 
 ## Step 4: the build log

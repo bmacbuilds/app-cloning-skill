@@ -20,7 +20,7 @@ Output goes in the user's project:
 
 ```
 appcloning-plan/recon.md        the recon map (template: recon-map.md in this folder)
-appcloning-plan/features.csv    the feature matrix (template: features.csv in this folder)
+appcloning-plan/features.md    the feature matrix (template: features.md in this folder)
 appcloning-plan/screens/        reference screenshots of the original. Never shipped.
 ```
 
@@ -111,7 +111,7 @@ Mark guesses as guesses. architect turns this into a real schema.
 
 ## Step 7: feature matrix
 
-Write `appcloning-plan/features.csv` (columns: feature, area, priority, original,
+Write `appcloning-plan/features.md` (columns: feature, area, priority, original,
 clone, notes). Priority is must / should / could. `clone` starts at `no` for
 every row and gets filled in during the build. diff scores it.
 
@@ -130,6 +130,6 @@ few weeks), L (a quarter), XL (rescope it). No promises of a perfect clone.
 
 ## Output
 
-`appcloning-plan/recon.md` and `appcloning-plan/features.csv`, then a five-line summary: the
+`appcloning-plan/recon.md` and `appcloning-plan/features.md`, then a five-line summary: the
 core loop, screen and flow counts, the three hardest parts, what is out of
 scope, and the next step: the architect stage.

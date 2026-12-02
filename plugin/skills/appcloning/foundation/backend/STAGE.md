@@ -22,7 +22,7 @@ Reads `appcloning-plan/architecture.md`. Writes migrations and server code, and 
   through it.
 - **The user creates accounts and keys.** Claude never signs up for services,
   never types a password, card or live key. The user creates the Stripe,
-  Supabase, Resend or Google Cloud project and puts keys in `.env.local`.
+  Supabase, Resend or Google Cloud project and enters its keys themselves.
   Claude writes `.env.example` with every variable name and no values.
 - **Test mode first.** Stripe test keys and test cards until deploy.
 

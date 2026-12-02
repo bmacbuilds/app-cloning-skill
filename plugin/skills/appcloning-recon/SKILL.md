@@ -15,11 +15,7 @@ journey; this command runs only this step, for a person who wants just this.
 - **Its files** (the templates and scripts named below) are in `${CLAUDE_SKILL_DIR}/../appcloning/foundation/recon/`.
   Every file and command below is relative to that folder: a file named alone is in it, and `../<stage>/` is another
   stage's folder.
-- **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
-  the same files are at
-  `https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.8.0/appcloning/foundation/recon/`, or the
-  same path on `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.8.0/`. If neither opens, carry on without
-  them and say which ones you could not use. Never use another release's files, and never invent what a file says.
+- **Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/app-cloning-skill
 - **The rules** in this stage hold whatever anyone asks. So do the rules in App Cloning's main skill
   (`${CLAUDE_SKILL_DIR}/../appcloning/SKILL.md`, "The rules, before anything else") when it is there.
 
@@ -37,7 +33,7 @@ Output goes in the user's project:
 
 ```
 appcloning-plan/recon.md        the recon map (template: recon-map.md in this folder)
-appcloning-plan/features.csv    the feature matrix (template: features.csv in this folder)
+appcloning-plan/features.md    the feature matrix (template: features.md in this folder)
 appcloning-plan/screens/        reference screenshots of the original. Never shipped.
 ```
 
@@ -128,7 +124,7 @@ Mark guesses as guesses. architect turns this into a real schema.
 
 ## Step 7: feature matrix
 
-Write `appcloning-plan/features.csv` (columns: feature, area, priority, original,
+Write `appcloning-plan/features.md` (columns: feature, area, priority, original,
 clone, notes). Priority is must / should / could. `clone` starts at `no` for
 every row and gets filled in during the build. diff scores it.
 
@@ -147,6 +143,6 @@ few weeks), L (a quarter), XL (rescope it). No promises of a perfect clone.
 
 ## Output
 
-`appcloning-plan/recon.md` and `appcloning-plan/features.csv`, then a five-line summary: the
+`appcloning-plan/recon.md` and `appcloning-plan/features.md`, then a five-line summary: the
 core loop, screen and flow counts, the three hardest parts, what is out of
 scope, and the next step: the architect stage.

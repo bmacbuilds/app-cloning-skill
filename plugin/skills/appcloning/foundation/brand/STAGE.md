@@ -49,7 +49,7 @@ the date it was run. Never write "available" for a check nobody ran.
 | EU trademark | euipo.europa.eu eSearch, or TMview for many offices |
 | Canada | ised-isde.canada.ca trademarks database |
 | global | WIPO Global Brand Database |
-| domain | `whois name.com`, or the registrar's search |
+| domain | the registrar's search |
 | App Store and Play | search the exact name |
 | handles | X, Instagram, TikTok, GitHub |
 | the web | search "name + category" |

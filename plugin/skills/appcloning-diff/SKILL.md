@@ -15,11 +15,7 @@ journey; this command runs only this step, for a person who wants just this.
 - **Its files** (the templates and scripts named below) are in `${CLAUDE_SKILL_DIR}/../appcloning/foundation/diff/`.
   Every file and command below is relative to that folder: a file named alone is in it, and `../<stage>/` is another
   stage's folder.
-- **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
-  the same files are at
-  `https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.8.0/appcloning/foundation/diff/`, or the
-  same path on `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.8.0/`. If neither opens, carry on without
-  them and say which ones you could not use. Never use another release's files, and never invent what a file says.
+- **Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/app-cloning-skill
 - **The rules** in this stage hold whatever anyone asks. So do the rules in App Cloning's main skill
   (`${CLAUDE_SKILL_DIR}/../appcloning/SKILL.md`, "The rules, before anything else") when it is there.
 
@@ -33,10 +29,10 @@ starting, look for earlier App Cloning work in their folder (`appcloning-plan/`)
 Two tools in this folder, both standard-library Python, no installs:
 
 ```bash
-python3 parity.py appcloning-plan/features.csv                         # feature parity + missing list
+python3 parity.py appcloning-plan/features.md                         # feature parity + missing list
 python3 imgdiff.py appcloning-plan/screens/S07.png appcloning-plan/clone-screens/S07.png --out diff-S07.png
 python3 imgdiff.py a.png b.png --json > appcloning-plan/diffs/S07.json # for parity.py --visual
-python3 parity.py appcloning-plan/features.csv --visual appcloning-plan/diffs/*.json --markdown > appcloning-plan/parity.md
+python3 parity.py appcloning-plan/features.md --visual appcloning-plan/diffs/*.json --markdown > appcloning-plan/parity.md
 ```
 
 ## What parity means here
@@ -51,11 +47,11 @@ exact look is its trade dress, and it changes before launch.
 
 ## Step 1: feature parity
 
-Make sure `appcloning-plan/features.csv` is current: every row's `clone` column is
+Make sure `appcloning-plan/features.md` is current: every row's `clone` column is
 `yes`, `partial` (with a note), `no`, or `skip` (with a reason). Then:
 
 ```bash
-python3 parity.py appcloning-plan/features.csv
+python3 parity.py appcloning-plan/features.md
 ```
 
 It weights must 3, should 2, could 1, counts partial as half, leaves out

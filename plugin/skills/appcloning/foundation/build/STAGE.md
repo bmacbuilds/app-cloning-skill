@@ -13,7 +13,7 @@ ask: Build the interface and code around a working core
 # build
 
 Reads `appcloning-plan/recon.md`, `appcloning-plan/architecture.md`, `appcloning-plan/design/`.
-Updates `appcloning-plan/features.csv` (the `clone` column) and keeps
+Updates `appcloning-plan/features.md` (the `clone` column) and keeps
 `appcloning-plan/build-log.md`.
 
 ## The rules
@@ -54,7 +54,7 @@ Work in the order of `architecture.md`. For each screen:
    mobile width.
 5. Basics, every time: semantic HTML, labels on inputs, keyboard reachable,
    visible focus, images with alt text.
-6. Set the matching rows in `features.csv` to `yes` or `partial` (with a note).
+6. Set the matching rows in `features.md` to `yes` or `partial` (with a note).
 7. Screenshot it at the same viewport as the reference into
    `appcloning-plan/clone-screens/S07.png` for diff.
 8. One commit per screen: `build: S07 booking page`.
@@ -66,7 +66,7 @@ Work in the order of `architecture.md`. For each screen:
 - [ ] keyboard only: can complete the flow
 - [ ] no console errors
 - [ ] no hard-coded copy borrowed from the original
-- [ ] features.csv updated
+- [ ] features.md updated
 - [ ] screenshot saved for diff
 
 ## Step 4: the build log

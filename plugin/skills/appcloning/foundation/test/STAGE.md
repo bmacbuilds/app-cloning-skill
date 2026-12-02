@@ -46,13 +46,11 @@ Use roles and labels for selectors (`getByRole('button', { name: 'Book' })`),
 never CSS classes. See `e2e.example.spec.ts`.
 
 Look for Playwright with a command that never installs (a plain
-`npx playwright` downloads it), and install it, and the browser it
-downloads, only after the person says yes:
+`npx playwright` downloads it). If it is not there, ask the person to install
+Playwright and its browser themselves, then run the specs:
 
 ```bash
 npx --no-install playwright --version
-# only after their yes:
-npm i -D @playwright/test && npx playwright install chromium
 npx --no-install playwright test
 ```
 

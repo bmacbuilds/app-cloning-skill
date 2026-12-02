@@ -1,3 +1,4 @@
+```csv
 feature,area,priority,original,clone,notes
 Sign up with email or Google,onboarding,must,yes,no,
 Connect a calendar to read busy times,onboarding,must,yes,no,
@@ -17,3 +18,4 @@ Team round-robin,team,could,yes,no,
 Embed the booking page on a website,sharing,could,yes,no,
 Analytics on bookings,analytics,could,yes,no,
 Marketplace of third-party apps,integrations,could,yes,skip,their partner network is not part of the product you can rebuild
+```

@@ -8,7 +8,7 @@
     "\\bneeds? (a|an|the|to|more)\\b",
     "\\bno way to\\b",
     "\\bthere'?s no (way|option)\\b",
-    "\\b(can'?t|cannot|unable to) (even )?(add|change|edit|set|choose|export|import|customi[sz]e|connect|undo|delete|turn off)\\b",
+    "\\b(can'?t|cannot|unable to) (even )?(add|change|edit|choose|import|customi[sz]e|connect|undo|delete|turn off)\\b",
     "\\b(missing|lacks|lacking)\\b",
     "\\bdoesn'?t (have|support|let|allow)\\b",
     "\\bif only\\b",
