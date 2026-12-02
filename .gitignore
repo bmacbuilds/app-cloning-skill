@@ -11,5 +11,6 @@ coverage/
 .next/
 *.log
 
-# App Cloning ships its own build stage: never ignore it.
+# App Cloning ships its own build stage, and the plugin/ folder carries a copy of it: never ignore either.
 !appcloning/foundation/build/
+!plugin/skills/appcloning/foundation/build/

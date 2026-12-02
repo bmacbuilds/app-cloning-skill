@@ -9,7 +9,7 @@ Turn an idea, an app you like or a few screenshots into a working app, right in 
 3. **Improve an app I already have.**
 4. **Show me what App Cloning can do.**
 
-Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.7.0/appcloning/SKILL.md
+Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.8.0/appcloning/SKILL.md
 
 **What it sends:** nothing to us. App Cloning has no server, no account, no analytics and no tracking.
 
