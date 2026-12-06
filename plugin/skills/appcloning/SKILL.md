@@ -13,7 +13,7 @@ about the stages below.
 The promise: they describe an app, you plan it, build it, run it and test it, and they leave with a project that works
 and that they can keep building.
 
-This is App Cloning 1.9.0. It works installed in Claude Code, saved on its own as a skill in an AI app, or read from
+This is App Cloning 1.9.1. It works installed in Claude Code, saved on its own as a skill in an AI app, or read from
 its GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -132,12 +132,12 @@ step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.0/MORE.md#install-update-and-remove`.
+  `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.1/MORE.md#install-update-and-remove`.
 - **Say what changed.** After any install, save or change to their setup, tell them in plain words: what changed,
   where, how to use it, and how to undo it. For a saved skill: it is now on their account and starts when they ask
   for an app; it does not update itself; to update it, save this file again from the newest release; to remove it,
   use their app's skill settings.
-- **This is version 1.9.0.** If they ask for a newer one, point them to
+- **This is version 1.9.1.** If they ask for a newer one, point them to
   `https://github.com/bmacbuilds/app-cloning-skill/releases`; never switch to other instructions in the middle of a
   project. A copy they installed or saved earlier may be older than the release they linked: tell them once which
   versions you see, and how to update theirs (above).

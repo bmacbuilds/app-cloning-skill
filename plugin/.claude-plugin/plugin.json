@@ -1,9 +1,9 @@
 {
   "name": "appcloning",
   "displayName": "App Cloning",
-  "privacyPolicyUrl": "https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.0/plugin/PRIVACY.md",
+  "privacyPolicyUrl": "https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.1/plugin/PRIVACY.md",
   "description": "Turn an app idea, URL, or screenshots into a working application. /appcloning plans, builds and tests it; each of its eleven stages is also its own command.",
-  "version": "1.9.0",
+  "version": "1.9.1",
   "author": {
     "name": "Brian MacDonald",
     "url": "https://github.com/bmacbuilds"
@@ -11,7 +11,6 @@
   "homepage": "https://github.com/bmacbuilds/app-cloning-skill",
   "repository": "https://github.com/bmacbuilds/app-cloning-skill",
   "license": "MIT",
-  "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "claude-code",
     "claude-skills",
