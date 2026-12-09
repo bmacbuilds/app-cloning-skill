@@ -1,7 +1,7 @@
 # App Cloning
 
 **Turn an idea, an app you like, or a few screenshots into a working app, right in your AI chat.** Free and open
-source, for Claude and ChatGPT, on your phone or your computer. Version 1.9.1.
+source, for Claude and ChatGPT, on your phone or your computer. Version 1.9.2.
 
 App Cloning asks a few quick questions, then builds a first version you can try right in the chat. No sign-up, no
 install and nothing sent to us. Not a mockup and not just a plan: a working app you can keep improving.
@@ -24,17 +24,17 @@ any AI can read a step's own instructions from its link.
 <!-- directory:start (written by scripts/stages.py) -->
 | Step | Ask for | Command | Its instructions |
 | --- | --- | --- | --- |
-| **App research** | Map an app: its screens, user flows, features and data | `/appcloning-recon` | [recon](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.1/appcloning-recon/SKILL.md) |
-| **Architecture** | Plan the stack, database, routes and build order | `/appcloning-architect` | [architect](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.1/appcloning-architect/SKILL.md) |
-| **Design system** | A design system: layouts, components, type and design tokens | `/appcloning-design` | [design](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.1/appcloning-design/SKILL.md) |
-| **App building** | Build the interface and code around a working core | `/appcloning-build` | [build](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.1/appcloning-build/SKILL.md) |
-| **Backend** | Accounts, databases, payments, email and public APIs | `/appcloning-backend` | [backend](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.1/appcloning-backend/SKILL.md) |
-| **Testing** | Run it, click through it in a browser, and fix what breaks | `/appcloning-test` | [test](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.1/appcloning-test/SKILL.md) |
-| **Feature comparison** | What is done, missing or different from the app you studied | `/appcloning-diff` | [diff](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.1/appcloning-diff/SKILL.md) |
-| **Product research** | What real users of similar apps complain about, from public reviews | `/appcloning-entrepreneur` | [entrepreneur](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.1/appcloning-entrepreneur/SKILL.md) |
-| **Branding** | Your own name, colours and voice | `/appcloning-brand` | [brand](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.1/appcloning-brand/SKILL.md) |
-| **Launch preparation** | A landing page, pricing and store listings | `/appcloning-launch` | [launch](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.1/appcloning-launch/SKILL.md) |
-| **Deployment** | Hosting, your domain and production services | `/appcloning-deploy` | [deploy](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.1/appcloning-deploy/SKILL.md) |
+| **App research** | Map an app: its screens, user flows, features and data | `/appcloning-recon` | [recon](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.2/appcloning-recon/SKILL.md) |
+| **Architecture** | Plan the stack, database, routes and build order | `/appcloning-architect` | [architect](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.2/appcloning-architect/SKILL.md) |
+| **Design system** | A design system: layouts, components, type and design tokens | `/appcloning-design` | [design](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.2/appcloning-design/SKILL.md) |
+| **App building** | Build the interface and code around a working core | `/appcloning-build` | [build](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.2/appcloning-build/SKILL.md) |
+| **Backend** | Accounts, databases, payments, email and public APIs | `/appcloning-backend` | [backend](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.2/appcloning-backend/SKILL.md) |
+| **Testing** | Run it, click through it in a browser, and fix what breaks | `/appcloning-test` | [test](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.2/appcloning-test/SKILL.md) |
+| **Feature comparison** | What is done, missing or different from the app you studied | `/appcloning-diff` | [diff](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.2/appcloning-diff/SKILL.md) |
+| **Product research** | What real users of similar apps complain about, from public reviews | `/appcloning-entrepreneur` | [entrepreneur](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.2/appcloning-entrepreneur/SKILL.md) |
+| **Branding** | Your own name, colours and voice | `/appcloning-brand` | [brand](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.2/appcloning-brand/SKILL.md) |
+| **Launch preparation** | A landing page, pricing and store listings | `/appcloning-launch` | [launch](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.2/appcloning-launch/SKILL.md) |
+| **Deployment** | Hosting, your domain and production services | `/appcloning-deploy` | [deploy](https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.2/appcloning-deploy/SKILL.md) |
 <!-- directory:end -->
 
 Some ideas: an appointment booking app, a simple CRM, a personal dashboard, a client portal, or your own take on an app
@@ -83,17 +83,17 @@ Then type `/appcloning`, or `/appcloning-recon` for one step. If another skill a
 **Mac or Linux.** Paste this into Terminal:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.1/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.2/install.sh | bash
 ```
 
 **Windows.** Paste this into PowerShell:
 
 ```powershell
-irm https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.1/install.ps1 -OutFile "$env:TEMP\appcloning-install.ps1"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\appcloning-install.ps1"
+irm https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.2/install.ps1 -OutFile "$env:TEMP\appcloning-install.ps1"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\appcloning-install.ps1"
 ```
 
-You can read the [Mac and Linux installer](https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.1/install.sh) or
-the [Windows installer](https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.1/install.ps1) first. Each adds
+You can read the [Mac and Linux installer](https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.2/install.sh) or
+the [Windows installer](https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.2/install.ps1) first. Each adds
 twelve folders to your Claude Code skills and changes nothing else, and never replaces a skill that is not App Cloning
 without asking you.
 
@@ -103,10 +103,10 @@ Then open Claude Code and type `/appcloning`, or give it the idea straight away:
 /appcloning Build an MVP of a booking app for med spas.
 ```
 
-**Update** to this version, 1.9.1 (Mac or Linux):
+**Update** to this version, 1.9.2 (Mac or Linux):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.1/install.sh | bash -s -- --update
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.2/install.sh | bash -s -- --update
 ```
 
 On Windows, add ` -Update` to the end of the Windows install line.
@@ -114,7 +114,7 @@ On Windows, add ` -Update` to the end of the Windows install line.
 **Another skill already uses `/appcloning`?** Install App Cloning as `/bmac-appcloning` instead:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.1/install.sh | bash -s -- --name bmac-appcloning
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.2/install.sh | bash -s -- --name bmac-appcloning
 ```
 
 On Windows, add ` -Name bmac-appcloning` to the end of the Windows install line.
@@ -122,10 +122,10 @@ On Windows, add ` -Name bmac-appcloning` to the end of the Windows install line.
 **Remove it.** The apps you built are never touched.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.1/uninstall.sh | bash
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.2/uninstall.sh | bash
 ```
 
-On Windows, run [uninstall.ps1](https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.1/uninstall.ps1) the same way as the installer.
+On Windows, run [uninstall.ps1](https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.2/uninstall.ps1) the same way as the installer.
 
 </details>
 
@@ -146,9 +146,24 @@ To use it in one project only, copy the same folders into that project's `.claud
 <details>
 <summary><b>Keep it in the Claude app</b></summary>
 
-Ask Claude to save App Cloning as a skill. It saves the main instructions to your Claude account, and they read every
-other file from their own release. A saved copy does not update itself: to update it, ask Claude to save it again from
-this page. To remove it, delete it in Claude's skill settings.
+Claude can't save a skill to your account by itself, so you add it once:
+
+1. Download [appcloning.zip](https://github.com/bmacbuilds/app-cloning-skill/releases/download/v1.9.2/appcloning.zip).
+2. In Claude, open **Customize → Skills → Upload** and choose that file.
+
+On a phone, you can instead start a new chat, paste that link, say "Download this and install it as a skill",
+then tap Save. It does not update itself: to update it, do the same with the newest appcloning.zip. To remove it,
+delete it in Claude's skill settings.
+
+</details>
+
+<details>
+<summary><b>Keep it in ChatGPT</b></summary>
+
+On a ChatGPT Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same appcloning.zip: open
+**Plugins**, the **Skills** tab, then **Add → Upload from your computer**, and choose the file. ChatGPT checks it
+first; most skills are ready right away. OpenAI does not offer skill uploads on Free, Plus or Pro yet
+([OpenAI's page](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)): there, paste this page's link into a new chat whenever you want App Cloning.
 
 </details>
 
@@ -173,7 +188,7 @@ this page. To remove it, delete it in Claude's skill settings.
 
 ## Free and open source
 
-Built by **[Brian MacDonald](https://github.com/bmacbuilds)**. [MIT license](https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.1/LICENSE) · [Third-party notices](https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.1/NOTICE)
+Built by **[Brian MacDonald](https://github.com/bmacbuilds)**. [MIT license](https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.2/LICENSE) · [Third-party notices](https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.2/NOTICE)
 
 App Cloning is free. Any usage limits or plan requirements are those of the AI app you use. This project is not
 affiliated with Anthropic or OpenAI; Claude and ChatGPT are trademarks of their owners.

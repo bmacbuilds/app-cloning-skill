@@ -13,7 +13,7 @@ With the skills CLI: `npx skills add bmacbuilds/app-cloning-skill`
 3. **Improve an app I already have.**
 4. **Show me what App Cloning can do.**
 
-Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.1/appcloning/SKILL.md
+Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.2/appcloning/SKILL.md
 
 **What it sends:** nothing to us. App Cloning has no server, no account, no analytics and no tracking.
 
