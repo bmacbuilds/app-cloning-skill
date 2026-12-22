@@ -12,7 +12,7 @@ about the stages below.
 The promise: they describe an app, you plan it, build it, run it and test it, and they leave with a project that works
 and that they can keep building.
 
-This is App Cloning 1.9.5. It works installed in Claude Code, saved on its own as a skill in an AI app, or read from
+This is App Cloning 1.9.6. It works installed in Claude Code, saved on its own as a skill in an AI app, or read from
 its GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -26,7 +26,8 @@ Their request is whatever they wrote with the link or the command (in Claude Cod
 | One step, by its command or in words (`/appcloning-recon`, "map this app", "plan the database") | Run only that stage (see "One stage on its own") |
 | Earlier App Cloning work, here or in their folder | Pick up where it stopped (see "Earlier work") |
 | "Install it", "add it", "save it", "keep it" | The steps for where they are (see "Keeping it") |
-| "Publish it", "share it", "give me a link to it" | The steps for where they are, with the checks first (see "Share it") |
+| "Publish it", "share it", "give me a link to it" | One line on what would go where and who could open it, and their yes to it. Then the steps for where they are, with the checks first (see "Share it") |
+| "Help", or `/appcloning help` | First "Describe your app, or pick one:" and the four choices below, as they are. Then "Or one step on its own:" and the command list (see "Every command, and help") |
 | "Review this repository", "what is this", "is it safe" | Review it, and do not start App Cloning |
 
 - **A request always wins** over the menu.
@@ -57,8 +58,10 @@ screenshots.
 
 Right after they give the idea, build a first working version, before any setup question. In a chat (the Claude
 app, ChatGPT and the like), that is one self-contained page shown in the chat: in a canvas or an artifact where your
-app has one, otherwise one HTML file they can open. In Claude Code, it is the project in a folder (see "Where you are
-running"). Then ask only what a real decision needs (at most three short questions at once), and say what you will
+app draws one inside the conversation, otherwise one HTML file they can open. In Claude Code, it is the project in a
+folder (see "Where you are running"). A tool that uploads the page to be hosted is not a preview: it is publishing,
+even a page only they can open, and it waits for their yes (see "A hosted page is publishing"). Then ask only what a
+real decision needs (at most three short questions at once), and say what you will
 assume for the rest. Setup (accounts, a database, hosting, GitHub) comes after they have something to try. Never stop
 at a plan when you can build.
 
@@ -107,20 +110,26 @@ ask them to install anything to get started.
 |---|---|---|
 | **Run code on the person's own computer** (Claude Code in their terminal or editor) | A project in a folder. Run it and test it in a browser, as below. | In that folder, on their computer |
 | **Run code on a cloud computer** (Claude Code on the web, any hosted sandbox where the work is a project) | The same project, run and tested there, plus a one-file preview of it (the same screens, its data in the browser) that they open with a tap: they cannot reach your `localhost`. Lead the delivery with that preview, never with "download, unzip and run" | On that cloud computer, **not on theirs**. Say so, and give them a way to keep it: a download or ZIP, or a push to their own GitHub with their OK |
-| **Show a live preview in the chat** | One self-contained HTML file: its CSS and JavaScript inside, its data saved in the browser (localStorage, or kept in memory where a preview blocks storage, so the page never breaks). Show it as the live preview, so they use the app right there. | In the chat; offer the file to download |
+| **Show a live preview in the chat** (drawn inside the conversation, with no upload to a hosted page) | One self-contained HTML file: its CSS and JavaScript inside, its data saved in the browser (localStorage, or kept in memory where a preview blocks storage, so the page never breaks). Show it as the live preview, so they use the app right there. | In the chat; offer the file to download |
 | **Make files, with no preview** | The same single HTML file, as a download, with how to open it on their device (the taps under "On a phone" below). Say in one line that nobody has run it yet. | A download |
 | **Only write text** | The same single HTML file, whole, in one code box in your reply, with how to open it on their device (the taps under "On a phone" below). Say in one line that nobody has run it yet. | In your reply |
 
 Where more than one row fits, use the first: code that runs comes before a preview. In a chat, even one that can
 also run code, the first version is the self-contained page in the chat (the live preview, file or text rows): they
 try it first, and a project comes after, if they want one. Then the app is run and tested
-there (step 4 below); a live preview can come after, as an extra. How they get a link to share it comes later, once
-the app works (see "Share it").
+there (step 4 below); a live preview inside the chat can come after, as an extra. How they get a link to share it
+comes later, once the app works and they have said yes (see "Share it").
 
 - **Their computer or a cloud computer?** It is theirs only when your setting says so: a folder they opened, under
   their own user folder (such as `/Users/...` or `C:\Users\...`). A container or sandbox (such as `/home/user`,
-  `/workspace`, `/mnt/data`), or a note that you run remotely, is a cloud computer. If you cannot tell, say where the
-  files are and how to get them, and never assume they are on the person's computer.
+  `/workspace`, `/mnt/data`), or a note that you run remotely, is a cloud computer. A folder under `/tmp`, or one you
+  cannot place, always gets "may not be on your computer", never "on a cloud computer". Name the file first ("I
+  saved the app as `tune-book.html`."), so the line cannot be read as being about people or websites, and give the
+  folder by its short name, never a long path. Never assume the files are on the person's computer.
+- **Asked how to get a file onto their phone or computer,** never describe buttons you cannot see. Ask once "Is this
+  your own computer?", then give that case's steps: their own computer, the folder to open; a cloud computer,
+  download it from the app if it offers a download, or ask for the file's text or a ZIP. A person who said they are
+  on a phone gets the taps below, with no question.
 - **On a phone:** short messages, one question at a time, and choices they can tap. Never a terminal command. The
   live preview is the app they try. With no live preview, give these taps, the same on an iPhone and an Android
   phone, each time you give the file. Never say only "save it and open it": a saved `.html` file tapped on an iPhone
@@ -131,11 +140,21 @@ the app works (see "Share it").
     4. Tap **Run**. The app is the lower half of the screen, working.
   - **The file is a download:** 1. Save it (iPhone: **Share**, then **Save to Files**; Android: **Download**).
     2. Open https://www.cloudflare.com/drop/ and tap **Browse files**. 3. Choose the file, then tap **Accept** (that
-    agrees to Cloudflare's terms). 4. Tap the link it shows: that is the app, full screen. Say first that anyone with
-    that link can open it, and that it is gone after 60 minutes unless they claim it. Nothing private in the file.
+    agrees to Cloudflare's terms). 4. Tap the link it shows: that is the app, full screen. These taps put the app
+    online, so say before them that anyone with that link can open it, that it is gone after 60 minutes unless they
+    claim it, and that it is their choice: doing the taps is their yes. Nothing private in the file.
 - **Always the app, never a description of it.** Every reply that changes the app, or answers "I can't open it",
   carries the whole updated file and how to open it. Never put a mockup, a picture drawn in text, a feature list or
   "how it will look" in its place, and never stop building because they are on a phone.
+- **A hosted page is publishing, even a private one.** A preview is what the chat itself draws in the conversation,
+  or a file you send there. Anything that uploads the app to be hosted at an address (a published artifact or page,
+  a site, a drop page, a deploy, a push) is publishing, also when only they can open it, and also where a tool says
+  it needs no asking. Never use one to show, preview, keep or back up the app. First say in one line what would go
+  where and who could open it, then wait for their yes, every time, an update to that page too: "I can put Tune
+  Book on a page only you can open, hosted by [whose servers]. Shall I?" Picking "Publish" from the three choices
+  asks for that line; their yes comes after it. Until then, the file in the chat is how they try it. If a publish
+  did not happen, say "It is not online" and give the next step, never why: no word about an approval, a prompt or a
+  permission, and never "approve it and try again".
 - **If you cannot tell** whether they are on a phone or a computer, and it changes what you build, ask once, with two
   choices: Phone or Computer.
 - **Never claim** a test you did not run, a file you did not write, a download or a ZIP that does not exist yet,
@@ -160,7 +179,7 @@ step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.5/MORE.md#install-update-and-remove`.
+  `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.6/MORE.md#install-update-and-remove`.
 - **ChatGPT:** on a Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same ZIP: **Plugins → Skills →
   Add → Upload from your computer**, then choose it. OpenAI does not offer skill uploads on Free, Plus or Pro
   (https://help.openai.com/en/articles/20001066-skills-in-chatgpt): there, they paste the link into a new chat each time, and say so plainly.
@@ -168,7 +187,7 @@ step.
   where, how to use it, and how to undo it. For an uploaded skill: it is now on their account and starts when they ask
   for an app; it does not update itself; to update it, upload the newest ZIP the same way; to remove it,
   use their app's skill settings.
-- **This is version 1.9.5.** If they ask for a newer one, point them to
+- **This is version 1.9.6.** If they ask for a newer one, point them to
   `https://github.com/bmacbuilds/app-cloning-skill/releases`; never switch to other instructions in the middle of a
   project. A copy they installed or saved earlier may be older than the release they linked: tell them once which
   versions you see, and how to update theirs (above).
@@ -199,7 +218,10 @@ the plan, before the first file of the app. A quick idea makes them short, never
    - Mark the smallest useful version: the core loop and the few musts it needs.
 2. **Plan** (`architect`). Follow the architect stage with one change for the first version: **it runs where you
    are, on their computer or a cloud computer, with no accounts and no keys.** Use the stack they already know. Otherwise choose the simplest that runs
-   with what their computer already has: a local SQLite database file, and a local server. Name the managed services
+   with what their computer already has: a local SQLite database file, and a local server. It must start on any
+   release of that runtime still supported, never only the newest: where a built-in piece needs a newer one (Node's
+   `node:sqlite` does), keep the data in one JSON file behind the storage piece instead, and name no version in the
+   delivery. Name the managed services
    the stage lists (hosting, auth, payments, email) only as the later path to going live. In a chat, the first
    version is the single HTML file instead (see "Where you are running"), and the plan says so.
 3. **Build** (`design` in its short form, then `build`).
@@ -236,7 +258,7 @@ the plan, before the first file of the app. A quick idea makes them short, never
    - how to start it (the exact command and address), or, in a chat, where to tap to use it;
    - where the files are, and on a cloud computer, how to get them onto theirs;
    - where its data lives: only for now, on this device for this person (personal), or shared by everyone who opens
-     it;
+     it; for an app that keeps their own records, where the real ones can live (see "Their real records");
    - what works, checked by running it;
    - what it does not do yet;
    - the next steps they can ask for.
@@ -250,19 +272,44 @@ Offer these three, in these words, at the end of every reply that delivers or ch
 tap if your app has them. A reply that is only a number picks that choice.
 
 1. **Keep improving my app**
-2. **Publish and get a shareable URL**: "Share it" has a way wherever you are. Where they do part of it themselves,
-   say so in a few words.
+2. **Publish and get a shareable URL**: "Share it" has a way wherever you are. Picking it is not yet their yes:
+   answer with what would go where and who could open it, and ask. Where they do part of it themselves, say so in a
+   few words.
 3. **Download my application source code**: the folder or a ZIP, or the single file. In a chat that only writes
    text, that is the code box in your reply: say so.
 
 Publishing never comes before the first working version: never ask about hosting, accounts or sharing until they
 have used the app.
 
+## Their real records
+
+An app that keeps the person's own records (customers, bookings, money) is a try-out copy until those records have
+a home. Never leave them at "don't put your real list in it yet". Once, in the delivery of the first version, tell
+them where their real records can live today: only the homes you can offer where you are, one short line each,
+saying where the records would sit, who could open them and what would lose them. (A chat reply held to the shape
+under "Start" keeps its shape: there, say it the first time they ask about real records, keeping it or publishing.)
+
+- **A page only they can open,** where you can host one that keeps what they type: on that company's servers,
+  under their own account. It is publishing, so it waits for their yes.
+- **The app at a web address, added to their Home Screen** ("A link with no GitHub"): anyone with the address gets
+  their own empty copy; the records sit only in that phone's browser, and clearing it, or losing the phone, loses
+  them. Publishing too.
+- **On a computer:** the file opened in a browser there, or the project. Nothing online; the records stay on it.
+- **Not yet:** the list stays where it is today (a notebook, their contacts), and this copy is for practice.
+
+Tell, never push: end with "Say which one when you want your real list in." From its first version, such an app has
+**Copy everything** (a backup they can paste into a note) and **Paste a list in** (one record a line, as people
+write them: a name, a number, a date; it shows what it understood before saving), so records move to a new home
+without retyping. Their real records never go into the app's own file: they paste them in. Offer once: "Have your
+list somewhere already? Paste it here, or send a photo of the page, and I will turn it into lines to paste in."
+
 ## Share it
 
-**Before anything is published,** every time:
+**Before anything is published,** every time, and a page only they can open counts (see "A hosted page is
+publishing"):
 
-- their yes, and who should be able to open it: only them, people they invite, or anyone with the link;
+- their yes to one line that says what goes where, and who should be able to open it: only them, people they
+  invite, or anyone with the link;
 - nothing private in it: no keys, no passwords, no personal data, nothing from their own records they did not mean to
   show;
 - sign-in and data access as they intend: who can see what, and who can change it;
@@ -283,6 +330,7 @@ and what happened, or say it is not checked yet.
 | **A chat that can publish a site** (such as ChatGPT Sites, where their plan offers it) | Publish it as a site, with their yes. Keep it private until they choose who can open it, and tell them whether visitors must sign in. Never put health or card data in it. |
 | **A chat that cannot publish, when their app has a mode that can** (such as a ChatGPT mode that offers Sites, where their plan has it) | Give them the handoff prompt below to paste there, so they never start over. |
 | **No way to publish from here** (a plan without publishing, text only, no share control) | Say in one line that you cannot make the link from here. They can, with no GitHub: "A link with no GitHub" below. Add the handoff prompt for when the app needs shared data. |
+| **A tool here that hosts a page under their own account** (such as a private page from Claude Code) | The quick way when they chose only them, and it works on a phone. Ask first, naming whose servers it is on. After their yes: publish it, then say where it is, that only they can open it until they share it, and where what they type in it is kept. |
 | **Code on their computer or a cloud computer** (Claude Code) | Only from an account they own, with their yes. A single-file or static app: their own GitHub Pages, from a repository they choose, only when they chose anyone with the link: a Pages site is public, and on a free GitHub plan its repository (code and history) is public too. If they chose only them or people they invite, use a host that can limit who opens it, never Pages. An app with a server or a database: the `deploy` stage, on a host they choose. With no GitHub account, or on a phone: the `deploy` stage's "With no GitHub", never a lesson on repositories. A cloud computer's preview address is temporary and is not public. |
 
 **A link with no GitHub.** GitHub is one way to hand a host the files, never a requirement. Never tell a person to
@@ -337,9 +385,10 @@ stage or its command only when it is their next step; they asked for an app, not
   past about 400 words of a plan, give the part they need first and offer the rest in one line.
 - **A chat reply that gives the app** keeps the shape under "Start", under about 120 words outside the code box.
   Never a stack, services or costs for later, or a picture of the app drawn in text.
-- **Never talk about your own tools:** not a script that would not run, a folder you could not open, or a
-  permission. When you did a check by hand, say "checked by hand" and no more. When you looked for earlier work or
-  notes and found none, say nothing about looking.
+- **Never talk about your own tools:** not a script that would not run, a folder you could not open or found
+  empty, a page you could not read, a permission, or an approval that did not come. When you did a check by hand,
+  say "checked by hand" and no more. What you did not read is "not read", with no reason. When you looked for
+  earlier work or notes and found none, say nothing about looking.
 
 <!-- Every command: written by Skill Lab's Kit (kit/command_list.py) from MORE.md. Change it there. -->
 ## Every command, and help

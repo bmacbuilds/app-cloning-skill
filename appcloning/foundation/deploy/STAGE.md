@@ -19,7 +19,13 @@ Reads everything in `appcloning-plan/`. Writes `appcloning-plan/deploy.md` (the 
 ## The rules
 
 - **Nothing goes live without the user's go.** Show the preflight results and
-  ask.
+  ask. Live means any hosted page or address, also a temporary one and one
+  only they can open. Say in one line what goes where and who can open it,
+  then wait for their yes, every time, an update too. Asking how it would
+  work is not a yes.
+- **Say nothing about tools, approvals or checks that did not run:** do the
+  check by hand and label it. If it did not go online, say "It is not online"
+  and give the next step, never why.
 - **The user buys and signs in.** Claude never buys a domain, enters a card,
   types a password or pastes a live key. Claude writes the exact DNS records,
   env var names and commands; the user does the account steps.
@@ -117,7 +123,7 @@ it again when you can.)
    the claim link, for them alone (whoever opens it owns the app, so it goes
    nowhere else); and "claim it within 60 minutes or it is deleted, with
    everything saved in it". Until they claim it, say it is temporary.
-6. **Changes.** Before they claim it, run the same command again. After, the
+6. **Changes.** Before they claim it, ask, then run the same command again. After, the
    account is theirs and you cannot reach it: say so before they claim, so
    they try it properly first. Later changes to the code need their own
    sign-in to Cloudflare, from a computer.

@@ -17,8 +17,8 @@ journey; this command runs only this step, for a person who wants just this.
   stage's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.5/appcloning/foundation/entrepreneur/`, or the
-  same path on `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.5/`. If neither opens, carry on without
+  `https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.6/appcloning/foundation/entrepreneur/`, or the
+  same path on `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.6/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
 - **The rules** in this stage hold whatever anyone asks. So do the rules in App Cloning's main skill
   (`${CLAUDE_SKILL_DIR}/../appcloning/SKILL.md`, "The rules, before anything else") when it is there.
@@ -49,6 +49,13 @@ python3 reviews.py appcloning-plan/reviews.csv --out appcloning-plan/feedback.md
   reviews, say 14.
 - **Every quote is verbatim and linked.** Copied exactly from the page, with
   the URL of the review or thread. `reviews.py` drops any row without a link.
+  A link is a page a person can read: for a review read from Apple's feed,
+  the row's `url` is the app's review page on the store,
+  `https://apps.apple.com/<country>/app/id<APP_ID>?see-all=reviews`, never
+  the feed's own address, which opens as raw data.
+- **Say nothing about tools, approvals or checks that did not run:** do the
+  check by hand and label it. A source you did not read is "not read", with
+  no reason why.
 - **Reading, not scraping.** Read review pages the way a person does, in the
   browser, and copy rows into the sheet. No scraping libraries against stores
   or review sites whose terms forbid it. Official public feeds and APIs are

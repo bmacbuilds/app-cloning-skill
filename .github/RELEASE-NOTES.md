@@ -1,3 +1,13 @@
+# App Cloning 1.9.6
+
+- **Your app never goes on a hosted page, even a private one, until you say yes** to one plain line that says what goes where and who can open it.
+- **You are told once where your real customer list can live,** and what each choice means.
+- **Every app that keeps your records has "Copy everything" and "Paste a list in".** Send a photo of your notebook and get lines to paste.
+- **Help starts with the four plain choices.**
+- **Review quotes link to the store's own review page,** and the apps run on any current Node.
+
+Free and open source (MIT), by Brian MacDonald. Get it at https://www.bmacbuilds.us/app-cloning-skill
+
 # App Cloning 1.9.5
 
 - **On a phone you get the working app and the exact taps to open it,** never a description of it. Before, a person in a chat on a phone could not open what was built.
