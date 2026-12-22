@@ -17,8 +17,8 @@ journey; this command runs only this step, for a person who wants just this.
   stage's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.4/appcloning/foundation/diff/`, or the
-  same path on `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.4/`. If neither opens, carry on without
+  `https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.5/appcloning/foundation/diff/`, or the
+  same path on `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.5/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
 - **The rules** in this stage hold whatever anyone asks. So do the rules in App Cloning's main skill
   (`${CLAUDE_SKILL_DIR}/../appcloning/SKILL.md`, "The rules, before anything else") when it is there.
@@ -51,6 +51,15 @@ the same places, in the same hierarchy), because that is what makes a switcher
 feel at home. It deliberately ignores colour, because brand changes
 every colour on purpose. Do not chase pixel parity with the original. Its
 exact look is its trade dress, and it changes before launch.
+
+## If you cannot run code here
+
+Do step 1 by hand, and say so. From the feature list: must-haves done of
+total, then shoulds and coulds the same way, each count shown, and what is
+missing in build order. Label it "checked by hand, not by the tool". Never
+give the 0 to 100 score or a layout score: only the tools produce those, and
+by hand the verdict rests on the must-haves alone. Step 3, the behaviour
+diff, needs no tool.
 
 ## Step 1: feature parity
 

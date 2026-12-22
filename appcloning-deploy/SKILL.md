@@ -17,8 +17,8 @@ journey; this command runs only this step, for a person who wants just this.
   stage's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.4/appcloning/foundation/deploy/`, or the
-  same path on `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.4/`. If neither opens, carry on without
+  `https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.5/appcloning/foundation/deploy/`, or the
+  same path on `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.5/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
 - **The rules** in this stage hold whatever anyone asks. So do the rules in App Cloning's main skill
   (`${CLAUDE_SKILL_DIR}/../appcloning/SKILL.md`, "The rules, before anything else") when it is there.
@@ -45,7 +45,8 @@ Reads everything in `appcloning-plan/`. Writes `appcloning-plan/deploy.md` (the 
   env var names and commands; the user does the account steps.
 - **Not until it is rebranded.** The sweep must be clean. No exceptions.
 - **Their host, never ours.** App Cloning hosts nothing. The app goes on an
-  account the user owns and chose.
+  account the user owns and chose. A host's no-account preview is nobody's
+  until they claim it: say it is temporary until then.
 - **Say where the data lives** before it goes live: personal (each person sees
   only their own) or shared, and who can see and change what. Nothing private
   (keys, passwords, personal data) ships in the app.
@@ -92,9 +93,69 @@ Any failure stops the deploy. Say which and why.
 
 ## Step 3: host and domain
 
-Default: Vercel for Next.js (Netlify, Cloudflare Pages, Fly or Render
+**The person already uses GitHub** (the project has a GitHub remote, or they
+say so): Vercel for Next.js (Netlify, Cloudflare Pages, Fly or Render
 otherwise). Connect the repo so `main` deploys and pull requests get preview
 URLs.
+
+### With no GitHub
+
+Everyone else. Never ask a person to make a GitHub account or to learn what a
+repository is, never make a card the first step, and never send them to
+another product in place of their app. The files go straight from where you
+are to the host. Cloudflare takes a deploy with no account: it makes a
+temporary one, and the person claims it within 60 minutes with a free account
+to keep it. Unclaimed, it is deleted. (Read on 2026-12-22 at
+https://developers.cloudflare.com/workers/platform/claim-deployments/. Read
+it again when you can.)
+
+1. **Their yes, to three plain facts:** the app will be on the public
+   internet, at an address anyone who has it can open; going ahead accepts
+   Cloudflare's terms (https://www.cloudflare.com/terms/); trying it needs
+   no account, and keeping it takes a Cloudflare account of their own.
+2. **Pages only** (one file, or a folder with `index.html`, no shared data).
+   Put the files in a folder of their own, here `site`, and run:
+   `npm exec --yes wrangler@latest -- deploy ./site --name <app-name> --temporary --compatibility-date <today, YYYY-MM-DD>`
+3. **Shared data** (bookings, orders, anything the owner and every visitor
+   must see). Pages alone share nothing, so the server goes too, as a Worker
+   with a D1 database. D1 is SQLite: the rules and the queries stay, and only
+   the server and storage pieces change. In `wrangler.jsonc`: `main` (the
+   Worker), `assets` (the pages), and `d1_databases` with a `binding` and a
+   `database_name` and no id, so the deploy creates the database. The Worker
+   creates its tables when they are missing. Run the core flow against
+   `npx wrangler dev` first, then:
+   `npm exec --yes wrangler@latest -- deploy --temporary`
+   The owner's page needs a sign-in before anyone else has the link: the
+   owner sets their own password on their first visit. Never put a password
+   in the code or in the chat. What the owner will change later (prices,
+   hours, days off) is edited on the owner's page, never in the code.
+4. **Check it.** Open the `workers.dev` address it prints and run the core
+   flow. A cloud computer may be shown a robot check ("Just a moment") in
+   place of the page: then say you could not open it from here, and that
+   their own three taps are the check.
+5. **Hand it over in one short message:** the address; the three taps to try;
+   the claim link, for them alone (whoever opens it owns the app, so it goes
+   nowhere else); and "claim it within 60 minutes or it is deleted, with
+   everything saved in it". Until they claim it, say it is temporary.
+6. **Changes.** Before they claim it, run the same command again. After, the
+   account is theirs and you cannot reach it: say so before they claim, so
+   they try it properly first. Later changes to the code need their own
+   sign-in to Cloudflare, from a computer.
+
+**They do it themselves** (you cannot run commands here, or they would
+rather): a pages-only app goes on a drop page. Cloudflare Drop
+(https://www.cloudflare.com/drop/) and Vercel Drop (https://vercel.com/drop) each
+take one `.html` file, a ZIP or a folder, with no account to start. Give them
+the file, then the taps: 1. open the page and tap **Browse files** (on a
+computer, drag the file on); 2. choose the file and tap **Accept** (that
+agrees to the host's terms); 3. tap the link it shows; 4. tap **Claim**
+to keep it, before it expires (Cloudflare gives 60 minutes).
+
+**If this route will not go** (the command fails twice, or the app needs what
+a Worker cannot do): say so in one line, and offer what is left as choices: a
+host whose command-line tool uploads the folder, with a sign-in they approve
+on their phone (look up its price first, and say if it wants a card), or
+GitHub after all, one step at a time.
 
 The domain, after the user buys it at any registrar:
 

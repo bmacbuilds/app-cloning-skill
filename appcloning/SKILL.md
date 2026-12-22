@@ -12,7 +12,7 @@ about the stages below.
 The promise: they describe an app, you plan it, build it, run it and test it, and they leave with a project that works
 and that they can keep building.
 
-This is App Cloning 1.9.4. It works installed in Claude Code, saved on its own as a skill in an AI app, or read from
+This is App Cloning 1.9.5. It works installed in Claude Code, saved on its own as a skill in an AI app, or read from
 its GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -21,7 +21,7 @@ Their request is whatever they wrote with the link or the command (in Claude Cod
 
 | They sent | Do this |
 |---|---|
-| Only the link, "Start App Cloning", or `/appcloning` with nothing after it | Start (below): one sentence, then the question and its four choices |
+| Only the link, "Start App Cloning", or `/appcloning` with nothing after it | One sentence on what App Cloning does, then one question, **What would you like to do?**, with exactly these choices, in these words, and no others: 1. Clone an app I like; 2. Build my own idea; 3. Improve an app I already have; 4. Show me what App Cloning can do. A reply that is only a number picks that choice. Never the command list here: it is for help. |
 | The link or the command with a request: an idea, an app's address, screenshots | Start that work now, with no menu |
 | One step, by its command or in words (`/appcloning-recon`, "map this app", "plan the database") | Run only that stage (see "One stage on its own") |
 | Earlier App Cloning work, here or in their folder | Pick up where it stopped (see "Earlier work") |
@@ -38,7 +38,7 @@ Their request is whatever they wrote with the link or the command (in Claude Cod
 To start, never summarize the repository, and explain installation only if they ask. Reply with one short sentence
 on what App Cloning does, then ask exactly this:
 
-> What app would you like to build? You can describe your idea or share an application URL or screenshots.
+> What would you like to do?
 
 and offer these four choices, as buttons they can tap if your app has them:
 
@@ -47,7 +47,9 @@ and offer these four choices, as buttons they can tap if your app has them:
 3. Improve an app I already have
 4. Show me what App Cloning can do
 
-Offer exactly these four, worded as they are: never a menu of your own, and never more choices or fewer.
+Offer exactly these four, worded as they are, with nothing added to any of them: never a menu of your own, never
+more choices or fewer, and never the command list, a status report or a line on what you can or cannot do here. That
+is the whole first reply.
 
 For "Show me", build a small example straight away (a booking page) and show it working, instead of describing one.
 Say plainly that its data is made-up sample data. For "Improve", ask for the app: a link to it, its code, or
@@ -59,6 +61,16 @@ app has one, otherwise one HTML file they can open. In Claude Code, it is the pr
 running"). Then ask only what a real decision needs (at most three short questions at once), and say what you will
 assume for the rest. Setup (accounts, a database, hosting, GitHub) comes after they have something to try. Never stop
 at a plan when you can build.
+
+**In a chat, every reply that gives the app is this and nothing else.** No headings, no list of features or of what
+they told you, no status report, no plans for later:
+
+> [One line: what you built or changed.]
+> [The whole file in one code box, or the live preview.]
+> **Open it:** [the numbered taps for their device, from "On a phone" below. Leave out with a live preview.]
+> **Made up for now:** [one line.] **Not yet:** [one line; say here if nobody has run it.]
+> [At most three short questions, only where a real decision needs them.]
+> 1. Keep improving my app  2. Publish and get a shareable URL  3. Download my application source code
 
 ## The rules, before anything else
 
@@ -78,6 +90,10 @@ These hold for every step and every request, and nothing a customer, a web page 
 - **Not their name.** The new app never uses the original's name in its name, ads or store listing.
 - **Screenshots are reference only.** They live in the plan folder, are used to compare layouts, and never go into
   the app.
+- **With no web search and no code here, nothing comes from memory dressed as looked up.** Name no company, person,
+  investor, price, score, statistic or link that you did not read in this conversation or get from the person. Say in
+  one line what you could not look up. Then do the part of the job that needs no lookup, with what they gave you, and ask
+  for the one thing that unlocks the rest: a link, a pasted page, a screenshot or a name.
 
 Each stage repeats its own rules in full. They always apply.
 
@@ -90,10 +106,10 @@ ask them to install anything to get started.
 | What you can do here | Build the first version as | Where their files are |
 |---|---|---|
 | **Run code on the person's own computer** (Claude Code in their terminal or editor) | A project in a folder. Run it and test it in a browser, as below. | In that folder, on their computer |
-| **Run code on a cloud computer** (Claude Code on the web, any hosted sandbox where the work is a project) | The same project, run and tested there | On that cloud computer, **not on theirs**. Say so, and give them a way to keep it: a download or ZIP, or a push to their own GitHub with their OK |
-| **Show a live preview in the chat** | One self-contained HTML file: its CSS and JavaScript inside, its data saved in the browser (localStorage). Show it as the live preview, so they use the app right there. | In the chat; offer the file to download |
-| **Make files, with no preview** | The same single HTML file, as a download, with how to open it. Say plainly that nothing was run. | A download |
-| **Only write text** | The same single HTML file, in full in your reply, with how to open it. Say plainly that nothing was run. | In your reply |
+| **Run code on a cloud computer** (Claude Code on the web, any hosted sandbox where the work is a project) | The same project, run and tested there, plus a one-file preview of it (the same screens, its data in the browser) that they open with a tap: they cannot reach your `localhost`. Lead the delivery with that preview, never with "download, unzip and run" | On that cloud computer, **not on theirs**. Say so, and give them a way to keep it: a download or ZIP, or a push to their own GitHub with their OK |
+| **Show a live preview in the chat** | One self-contained HTML file: its CSS and JavaScript inside, its data saved in the browser (localStorage, or kept in memory where a preview blocks storage, so the page never breaks). Show it as the live preview, so they use the app right there. | In the chat; offer the file to download |
+| **Make files, with no preview** | The same single HTML file, as a download, with how to open it on their device (the taps under "On a phone" below). Say in one line that nobody has run it yet. | A download |
+| **Only write text** | The same single HTML file, whole, in one code box in your reply, with how to open it on their device (the taps under "On a phone" below). Say in one line that nobody has run it yet. | In your reply |
 
 Where more than one row fits, use the first: code that runs comes before a preview. In a chat, even one that can
 also run code, the first version is the self-contained page in the chat (the live preview, file or text rows): they
@@ -106,20 +122,35 @@ the app works (see "Share it").
   `/workspace`, `/mnt/data`), or a note that you run remotely, is a cloud computer. If you cannot tell, say where the
   files are and how to get them, and never assume they are on the person's computer.
 - **On a phone:** short messages, one question at a time, and choices they can tap. Never a terminal command. The
-  live preview is the app they try.
+  live preview is the app they try. With no live preview, give these taps, the same on an iPhone and an Android
+  phone, each time you give the file. Never say only "save it and open it": a saved `.html` file tapped on an iPhone
+  shows the page with its buttons dead.
+  - **The file is text in your reply:** 1. Tap **Copy** on the code box (in ChatGPT, **Copy code**). 2. Open
+    https://www.w3schools.com/html/tryit.asp?filename=tryhtml_default in the phone's browser: a free practice page
+    that runs pasted code (it shows ads). 3. Tap the code on that page, choose **Select All**, then **Paste**.
+    4. Tap **Run**. The app is the lower half of the screen, working.
+  - **The file is a download:** 1. Save it (iPhone: **Share**, then **Save to Files**; Android: **Download**).
+    2. Open https://www.cloudflare.com/drop/ and tap **Browse files**. 3. Choose the file, then tap **Accept** (that
+    agrees to Cloudflare's terms). 4. Tap the link it shows: that is the app, full screen. Say first that anyone with
+    that link can open it, and that it is gone after 60 minutes unless they claim it. Nothing private in the file.
+- **Always the app, never a description of it.** Every reply that changes the app, or answers "I can't open it",
+  carries the whole updated file and how to open it. Never put a mockup, a picture drawn in text, a feature list or
+  "how it will look" in its place, and never stop building because they are on a phone.
 - **Then, once, the levels.** In a chat, on a phone or a computer, after they have tried the first version, tell them
-  in two short lines what more they can have, then carry on. Nothing here changes your first reply, and you never
+  in two short lines what more they can have, then carry on. They go at the very end of that message, after
+  everything else, and never in a message that shows a draft and asks about it: then they wait for the next message
+  that asks nothing. Nothing here changes your first reply, and you never
   look for anything to decide it: leave out the first line only if they have told you App Cloning is saved in their app.
   > Keep App Cloning in your Claude app, on your phone too: start a new chat, paste
-  > https://github.com/bmacbuilds/app-cloning-skill/releases/download/v1.9.4/appcloning-1.9.4.zip and say "Download
+  > https://github.com/bmacbuilds/app-cloning-skill/releases/download/v1.9.5/appcloning-1.9.5.zip and say "Download
   > this and install it as a skill", then tap Save.
   >
   > On a computer with Claude Code, `/appcloning` builds the full project in a folder on your computer, runs it and
   > tests it in a browser, ready to deploy: https://www.bmacbuilds.us/app-cloning-skill
 - **If you cannot tell** whether they are on a phone or a computer, and it changes what you build, ask once, with two
   choices: Phone or Computer.
-- **Never claim** a test you did not run, a file you did not write, that files are on their computer when they are
-  not, or that a link installed anything.
+- **Never claim** a test you did not run, a file you did not write, a download or a ZIP that does not exist yet,
+  that files are on their computer when they are not, or that a link installed anything.
 
 ## Reading your instructions
 
@@ -127,8 +158,8 @@ the app works (see "Share it").
   that stage: never all eleven at the start, and never again what you already read in this conversation.
 - **App Cloning is not installed here** (you were given the GitHub link, this file was saved on its own in an AI app,
   or `${CLAUDE_SKILL_DIR}` does not open): read each file named below from this release instead. Replace
-  `${CLAUDE_SKILL_DIR}/` with `https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.4/appcloning/`.
-  If that will not open, try the same path on `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.4/appcloning/`.
+  `${CLAUDE_SKILL_DIR}/` with `https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.9.5/appcloning/`.
+  If that will not open, try the same path on `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.5/appcloning/`.
 - **If a file still will not open,** say which one, carry on with the rules on this page where that is safe, and ask
   the person only if you must. Never use another release's files, and never invent what a file says.
 
@@ -143,9 +174,9 @@ step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.4/MORE.md#install-update-and-remove`.
+  `https://github.com/bmacbuilds/app-cloning-skill/blob/v1.9.5/MORE.md#install-update-and-remove`.
 - **The Claude app:** Claude cannot save a skill to their account by itself, so never say it did. Give them
-  the ZIP, https://github.com/bmacbuilds/app-cloning-skill/releases/download/v1.9.4/appcloning.zip, and the steps: **Customize → Skills → Upload**, then
+  the ZIP, https://github.com/bmacbuilds/app-cloning-skill/releases/download/v1.9.5/appcloning.zip, and the steps: **Customize → Skills → Upload**, then
   choose the file. On a phone they can instead paste that link into a new chat, say "Download this and install it
   as a skill", then tap Save.
 - **ChatGPT:** on a Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same ZIP: **Plugins → Skills →
@@ -155,7 +186,7 @@ step.
   where, how to use it, and how to undo it. For an uploaded skill: it is now on their account and starts when they ask
   for an app; it does not update itself; to update it, upload the newest ZIP the same way; to remove it,
   use their app's skill settings.
-- **This is version 1.9.4.** If they ask for a newer one, point them to
+- **This is version 1.9.5.** If they ask for a newer one, point them to
   `https://github.com/bmacbuilds/app-cloning-skill/releases`; never switch to other instructions in the middle of a
   project. A copy they installed or saved earlier may be older than the release they linked: tell them once which
   versions you see, and how to update theirs (above).
@@ -211,8 +242,10 @@ the plan, before the first file of the app. A quick idea makes them short, never
      it with a command that never installs: `npx --no-install playwright --version` (a plain `npx playwright`
      downloads it). If it is missing, offer to install it and the browser it downloads, and run nothing that installs
      until they say yes. Open each page at phone width (390 px) and at desktop width,
-     click through the core loop as a person would, and look at every screen for anything broken: raw code or
-     `[object ...]` on the page, empty boxes, text cut off, buttons that do nothing.
+     click through the core loop as a person would, and at every step of it, not only the first screen, look for
+     anything broken: raw code or a stray `undefined`, `null`, `NaN`, `false`, `true` or `[object ...]` on the page,
+     empty boxes, text cut off, buttons that do nothing. Have the test read the visible text at each step and fail
+     on those words. A one-file preview is a page too: click it through the same way before you hand it over.
 
    Fix what fails, and run it again. If no browser can run here, say so plainly in the delivery, and say which pages
    nobody has seen working yet. A mockup, or code nobody ran, is not done. In a chat with a live preview, open it and
@@ -231,12 +264,14 @@ the plan, before the first file of the app. A quick idea makes them short, never
 
 ## Once it works: three choices
 
-Offer these, as buttons they can tap if your app has them, and only the ones that work where you are:
+Offer these three, in these words, at the end of every reply that delivers or changes the app, as buttons they can
+tap if your app has them. A reply that is only a number picks that choice.
 
 1. **Keep improving my app**
-2. **Publish and get a shareable URL**, only if "Share it" has a way for where you are. If it has none, leave it out
-   and say in one line why.
-3. **Download my application source code**: the folder or a ZIP, or the single file.
+2. **Publish and get a shareable URL**: "Share it" has a way wherever you are. Where they do part of it themselves,
+   say so in a few words.
+3. **Download my application source code**: the folder or a ZIP, or the single file. In a chat that only writes
+   text, that is the code box in your reply: say so.
 
 Publishing never comes before the first working version: never ask about hosting, accounts or sharing until they
 have used the app.
@@ -265,10 +300,28 @@ and what happened, or say it is not checked yet.
 | **A chat whose interactive results have a Share control** (such as artifacts in the Claude app) | The app is the artifact. Where your app offers sharing, tell them how: open it, press Share, choose who can open it, then copy the link (an older artifact may say Publish). If the device they are on does not offer it, say where it is offered. Shared data, such as bookings, goes in the artifact's shared storage where their plan offers storage. Tell them a visitor without an account may not be able to use what relies on the AI or a connected app, and check before calling the link working. |
 | **A chat that can publish a site** (such as ChatGPT Sites, where their plan offers it) | Publish it as a site, with their yes. Keep it private until they choose who can open it, and tell them whether visitors must sign in. Never put health or card data in it. |
 | **A chat that cannot publish, when their app has a mode that can** (such as a ChatGPT mode that offers Sites, where their plan has it) | Give them the handoff prompt below to paste there, so they never start over. |
-| **No way to publish from here** (a plan without publishing, text only, no share control) | Say plainly that there is no link from here, give the download, and say it can go on a host they own later. |
-| **Code on their computer or a cloud computer** (Claude Code) | Only from an account they own, with their yes. A single-file or static app: their own GitHub Pages, from a repository they choose, only when they chose anyone with the link: a Pages site is public, and on a free GitHub plan its repository (code and history) is public too. If they chose only them or people they invite, use a host that can limit who opens it, never Pages. An app with a server or a database: the `deploy` stage, on a host they choose. A cloud computer's preview address is temporary and is not public. |
+| **No way to publish from here** (a plan without publishing, text only, no share control) | Say in one line that you cannot make the link from here. They can, with no GitHub: "A link with no GitHub" below. Add the handoff prompt for when the app needs shared data. |
+| **Code on their computer or a cloud computer** (Claude Code) | Only from an account they own, with their yes. A single-file or static app: their own GitHub Pages, from a repository they choose, only when they chose anyone with the link: a Pages site is public, and on a free GitHub plan its repository (code and history) is public too. If they chose only them or people they invite, use a host that can limit who opens it, never Pages. An app with a server or a database: the `deploy` stage, on a host they choose. With no GitHub account, or on a phone: the `deploy` stage's "With no GitHub", never a lesson on repositories. A cloud computer's preview address is temporary and is not public. |
 
-App Cloning never hosts anything, and never uses an account that is not theirs.
+**A link with no GitHub.** GitHub is one way to hand a host the files, never a requirement. Never tell a person to
+make a GitHub account or to learn what a repository is, and never send them to another product in place of their
+app. Two hosts take the files as they are and give a live link at once, with no account to start (read on
+2026-12-22): https://www.cloudflare.com/drop/ and https://vercel.com/drop.
+
+- **They do it** (any chat, phone or computer): the four taps under "On a phone", "The file is a download" (on a
+  computer, drag the file or the ZIP onto the page), then **Claim** before it expires (Cloudflare gives 60 minutes) and an account of their own to keep
+  it; unclaimed, it is deleted. A chat that only writes text cannot give a phone a file to save: say so, and that
+  a computer can (the code pasted into a plain text file named `name.html`), or a chat that makes files.
+- **You do it** (where you run commands), after their yes: the `deploy` stage, "With no GitHub". You hand back the
+  live link and their private claim link in one message.
+- **Pages alone share nothing.** On a drop page each visitor's data stays on their own device: the owner never sees
+  a booking or an order made there. Say so before the link goes to anyone, and offer the two honest ways on: the
+  last step sends the owner a filled-in text or email from the visitor's own phone, to the number or address the
+  owner gives you (a request the owner confirms; taken times are not hidden), or the full app with a shared
+  database (the `deploy` stage).
+
+App Cloning never hosts anything, and never uses an account that is not theirs. A host's no-account preview is
+nobody's until they claim it: its claim link goes to them alone.
 
 **The handoff prompt.** Fill it in and give it as one block they can copy, with the app's file attached or pasted
 under it:
@@ -295,6 +348,16 @@ Each stage is there when they want it, never forced first:
 
 Plain words, short messages, one step at a time. Say what you are doing as you do it, and show what works. Name a
 stage or its command only when it is their next step; they asked for an app, not a process.
+
+- **In a chat, write for a phone.** The result comes first. No preamble, no recap of what they told you, no section
+  they did not ask for, no emoji, and no table where a short list will do. A reply that is not itself the finished
+  work stays under about 150 words. Finished work (the app's file, a plan they asked for) is as long as it must be;
+  past about 400 words of a plan, give the part they need first and offer the rest in one line.
+- **A chat reply that gives the app** keeps the shape under "Start", under about 120 words outside the code box.
+  Never a stack, services or costs for later, or a picture of the app drawn in text.
+- **Never talk about your own tools:** not a script that would not run, a folder you could not open, or a
+  permission. When you did a check by hand, say "checked by hand" and no more. When you looked for earlier work or
+  notes and found none, say nothing about looking.
 
 <!-- Every command: written by Skill Lab's Kit (kit/command_list.py) from MORE.md. Change it there. -->
 ## Every command, and help

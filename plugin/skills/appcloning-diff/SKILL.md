@@ -48,6 +48,15 @@ feel at home. It deliberately ignores colour, because brand changes
 every colour on purpose. Do not chase pixel parity with the original. Its
 exact look is its trade dress, and it changes before launch.
 
+## If you cannot run code here
+
+Do step 1 by hand, and say so. From the feature list: must-haves done of
+total, then shoulds and coulds the same way, each count shown, and what is
+missing in build order. Label it "checked by hand, not by the tool". Never
+give the 0 to 100 score or a layout score: only the tools produce those, and
+by hand the verdict rests on the must-haves alone. Step 3, the behaviour
+diff, needs no tool.
+
 ## Step 1: feature parity
 
 Make sure `appcloning-plan/features.md` is current: every row's `clone` column is
