@@ -1,3 +1,10 @@
+# App Cloning 1.10.0
+
+- **Say "AI BIO" and it writes yours:** a free page ChatGPT and other AI can read to find you, cite you and recommend you. You paste it at https://aibio.site/import, and nothing goes live until you publish.
+- **One short invitation instead of six,** once in a chat and only after the work is done.
+
+Free and open source (MIT), by Brian MacDonald. Get it at https://www.bmacbuilds.us/app-cloning-skill
+
 # App Cloning 1.9.6
 
 - **Your app never goes on a hosted page, even a private one, until you say yes** to one plain line that says what goes where and who can open it.
