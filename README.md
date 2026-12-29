@@ -1,14 +1,12 @@
-# App Cloning
+# App Cloning Skill for Claude and ChatGPT
 
-Turn an idea, an app you like or a few screenshots into a working app, right in Claude or ChatGPT.
+Clone an app you like, or build your own idea, with Claude or ChatGPT. These 11 free skills turn a link, a few screenshots or one sentence into a working app: the plan, the design, the code, the tests and the launch.
 
-**Start here:** App Cloning's instructions are one plain text file, https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.10.0/appcloning/SKILL.md. An AI app that was given this link opens that file first, then replies. This page is only the cover.
-
-Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
+**To start:** paste this link into Claude or ChatGPT, then say what you want: https://github.com/bmacbuilds/app-cloning-skill
 
 Bonus: claim your free AI BIO so ChatGPT and other AI can find you, cite you and recommend you before someone else takes your name: https://aibio.site
 
-With the skills CLI: `npx skills add bmacbuilds/app-cloning-skill`
+**Start here:** App Cloning's instructions are one plain text file, https://raw.githubusercontent.com/bmacbuilds/app-cloning-skill/v1.10.0/appcloning/SKILL.md. An AI app that was given this link opens that file first, then replies. This page is only the cover.
 
 ## What would you like to do?
 
@@ -23,10 +21,14 @@ Its instructions, in one plain text file: https://raw.githubusercontent.com/bmac
 
 Free and open source, by Brian MacDonald. Everything else, and how to install it in Claude Code: [MORE.md](MORE.md).
 
+With the skills CLI: `npx skills add bmacbuilds/app-cloning-skill`
+
+Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
+
 <!-- Every command: written by Skill Lab's Kit (kit/command_list.py) from MORE.md. Change it there. -->
 ## Every command
 
-App Cloning is one skill, `/appcloning`, and each of its 11 commands also works on its own: type the command, or say the words. In a chat with App Cloning, say "help" to see this list.
+App Cloning has 11 app building skills for Claude and ChatGPT. Type the command, or say the words. In a chat with App Cloning, say "help" to see this list.
 
 | Command | Or say |
 |---|---|
@@ -41,3 +43,15 @@ App Cloning is one skill, `/appcloning`, and each of its 11 commands also works 
 | `/appcloning-brand` | Your own name, colours and voice |
 | `/appcloning-launch` | A landing page, pricing and store listings |
 | `/appcloning-deploy` | Hosting, your domain and production services |
+
+## Questions people ask
+
+**Can Claude clone an app?** Yes. Share its link or a few screenshots. The skill maps its screens and features, then builds you a working app with your own name, colours and voice.
+
+**Can I build an app without an app to copy?** Yes. "A booking app for my studio" is enough to start.
+
+**Do I need to know how to code?** You describe the app in your own words, and the skill writes the code. Putting it online uses hosting and accounts of your own.
+
+**Is it free?** Yes, it is free and open source. You use your own Claude or ChatGPT.
+
+**Do I have to install anything?** No. Paste the link above to start. To have `/appcloning` ready in Claude Code, [install it](MORE.md#install-update-and-remove).
