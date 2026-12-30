@@ -23,7 +23,7 @@ Free and open source, by Brian MacDonald. Everything else, and how to install it
 
 With the skills CLI: `npx skills add bmacbuilds/app-cloning-skill`
 
-Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
+Part of the AI BIO Free Skills Library: https://aibio.site/skills. This skill’s page: https://aibio.site/skills/app-cloning-skill
 
 <!-- Every command: written by Skill Lab's Kit (kit/command_list.py) from MORE.md. Change it there. -->
 ## Every command
